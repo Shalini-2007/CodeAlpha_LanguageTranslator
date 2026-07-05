@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Translation Tool</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            <i class="fa-solid fa-language"></i>
+            Language Translation Tool
+        </h1>
+
+        <div class="card">
+
+            <label>Enter Text</label>
+
+            <textarea
+                id="inputText"
+                placeholder="Type your text here..."
+                maxlength="500"></textarea>
+
+
+        </div>
+
+        <div class="language-section">
+
+            <div class="language-box">
+
+                <label>From</label>
+
+                <select id="sourceLanguage">
+
+                    <option value="en">English</option>
+                    <option value="ta">Tamil</option>
+                    <option value="hi">Hindi</option>
+                    <option value="te">Telugu</option>
+                    <option value="kn">Kannada</option>
+                    <option value="ml">Malayalam</option>
+
+                </select>
+
+            </div>
+
+            <button id="swapBtn" title="Swap Languages">
+
+                <i class="fa-solid fa-right-left"></i>
+
+            </button>
+
+            <div class="language-box">
+
+                <label>To</label>
+
+                <select id="targetLanguage">
+
+                    <option value="ta">Tamil</option>
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="te">Telugu</option>
+                    <option value="kn">Kannada</option>
+                    <option value="ml">Malayalam</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="button-group">
+
+            <button id="translateBtn">
+
+                <i class="fa-solid fa-globe"></i>
+
+                Translate
+
+            </button>
+
+            <button id="clearBtn">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Clear
+
+            </button>
+
+        </div>
+
+        <div id="loading" class="loading">
+
+            <i class="fa-solid fa-spinner fa-spin"></i>
+
+            Translating...
+
+        </div>
+
+        <div class="card">
+
+            <label>Translated Text</label>
+
+            <textarea
+                id="outputText"
+                readonly
+                placeholder="Translation will appear here..."></textarea>
+
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
